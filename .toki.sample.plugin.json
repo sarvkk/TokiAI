@@ -1,0 +1,6 @@
+{
+  "name": "example-hooks",
+  "pre_tool": "echo pre:$TOKI_HOOK_PAYLOAD",
+  "post_tool": "echo post:$TOKI_HOOK_PAYLOAD",
+  "pre_commit": "echo pre-commit"
+}

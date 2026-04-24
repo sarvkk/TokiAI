@@ -1,0 +1,19 @@
+[app]
+name = "toki"
+workspace_root = "."
+database_url = "sqlite:///home/sarvkk/Documents/passion-project/TokiAI/.toki/sessions.db"
+
+[model]
+provider = "openai"
+model = "nvidia/nemotron-3-super-120b-a12b:free"
+base_url = "https://openrouter.ai/api"
+temperature = 0.1
+
+[tools]
+allow_shell = true
+shell_timeout_secs = 30
+allow_file_write = true
+allow_patch_apply = true
+[plugins]
+enabled = true
+directory = ".toki/plugins"
